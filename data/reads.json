@@ -1,7 +1,16 @@
 {
-  "date": "2026-11-27",
-  "edition": 88,
+  "date": "2026-11-28",
+  "edition": 89,
   "reads": [
+    {
+      "field": "Science & Mind",
+      "minutes": 15,
+      "title": "Heat Can Kill. It Can Also Heal",
+      "author": "Lina Zeldovich",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
+      "note": "From sauna sessions to hospital hyperthermia, it is emerging as a promising healing…"
+    },
     {
       "field": "Mind",
       "minutes": 15,
@@ -37,15 +46,6 @@
       "publication": "Nautilus",
       "url": "https://nautil.us/the-rise-of-the-fire-creatures-1287034/",
       "note": "When human beings learned to tame heat and light we became a different species…"
-    },
-    {
-      "field": "Life & Earth",
-      "minutes": 11,
-      "title": "The Scientist Who Wants to Save Cranberries",
-      "author": "Bob Grant",
-      "publication": "Nautilus",
-      "url": "https://nautil.us/the-scientist-who-wants-to-save-cranberries-1287118/",
-      "note": "A conversation with a Salk Institute plant genomicist, and cranberry fanatic, on his research into improving the fate of the Thanksgiving…"
     }
   ]
 }
