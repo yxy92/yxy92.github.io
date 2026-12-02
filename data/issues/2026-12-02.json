@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "edition": 92,
+  "reads": [
+    {
+      "field": "Technology",
+      "minutes": 17,
+      "title": "What was coding?",
+      "author": "Samuel Arbesman",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "note": "AI now writes much of our software. Some developers mourn; others rejoice."
+    },
+    {
+      "field": "Philosophy",
+      "minutes": 15,
+      "title": "Does Behavior Emerge From Beyond the Physical World?",
+      "author": "Natalie Wolchover",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "note": "&ldquo;O f all the many unpopular positions I&rsquo;ve taken over the decades &hellip; this one has by far generated the most pushback,&rdquo; Michael Levin, the prominent…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 19,
+      "title": "The Road To Modernity Leads West From China",
+      "author": "Jacob Dreyer",
+      "publication": "Noema",
+      "url": "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china",
+      "note": "All roads once led to Rome, pulling conquered peoples and ambitious immigrants toward an imperial center."
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 19,
+      "title": "Striving blind and raw",
+      "author": "David Bather Woods",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+      "note": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist."
+    },
+    {
+      "field": "Science & Mind",
+      "minutes": 15,
+      "title": "Heat Can Kill. It Can Also Heal",
+      "author": "Lina Zeldovich",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
+      "note": "From sauna sessions to hospital hyperthermia, it is emerging as a promising healing…"
+    }
+  ]
+}

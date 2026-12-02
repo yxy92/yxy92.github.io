@@ -1,25 +1,5 @@
 [
   {
-    "url": "https://www.quantamagazine.org/in-an-age-of-ai-a-physicist-seeks-what-endures-20260903/",
-    "featuredAt": "2026-09-03"
-  },
-  {
-    "url": "https://aeon.co/essays/neuroqueer-expression-and-the-limits-of-social-tolerance",
-    "featuredAt": "2026-09-03"
-  },
-  {
-    "url": "https://www.noemamag.com/the-tantalizing-possibility-of-locating-consciousness-in-the-brain",
-    "featuredAt": "2026-09-03"
-  },
-  {
-    "url": "https://nautil.us/how-music-sparks-imagination-1284721/",
-    "featuredAt": "2026-09-03"
-  },
-  {
-    "url": "https://aeon.co/essays/polite-debate-has-privilege-the-marginalised-need-zealotry",
-    "featuredAt": "2026-09-03"
-  },
-  {
     "url": "https://aeon.co/essays/why-western-democracy-is-ailing-and-how-to-fix-it",
     "featuredAt": "2026-09-04"
   },
@@ -678,5 +658,9 @@
   {
     "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
     "featuredAt": "2026-12-01"
+  },
+  {
+    "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+    "featuredAt": "2026-12-02"
   }
 ]

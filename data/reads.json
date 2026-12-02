@@ -1,7 +1,16 @@
 {
-  "date": "2026-12-01",
-  "edition": 91,
+  "date": "2026-12-02",
+  "edition": 92,
   "reads": [
+    {
+      "field": "Technology",
+      "minutes": 17,
+      "title": "What was coding?",
+      "author": "Samuel Arbesman",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "note": "AI now writes much of our software. Some developers mourn; others rejoice."
+    },
     {
       "field": "Philosophy",
       "minutes": 15,
@@ -37,15 +46,6 @@
       "publication": "Nautilus",
       "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
       "note": "From sauna sessions to hospital hyperthermia, it is emerging as a promising healing…"
-    },
-    {
-      "field": "Mind",
-      "minutes": 15,
-      "title": "The energy of thought",
-      "author": "David Colaço & Philipp Haueis",
-      "publication": "Aeon",
-      "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
-      "note": "We have an astonishing number of models of how the mind works. All of them neglect something essential - by David Colaço & Philipp Haueis Read on…"
     }
   ]
 }
