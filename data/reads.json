@@ -1,7 +1,43 @@
 {
-  "date": "2026-12-02",
-  "edition": 92,
+  "date": "2026-12-03",
+  "edition": 93,
   "reads": [
+    {
+      "field": "Mathematics",
+      "minutes": 12,
+      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "author": "Erica Klarreich",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "note": "Figuring out how to divvy up goods fairly is, quite literally, a task of biblical proportions."
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 25,
+      "title": "Should women be kings?",
+      "author": "Zachary H Garfield",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+      "note": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 29,
+      "title": "A Wikipedia Of Alternative Facts?",
+      "author": "Claire Wilmot",
+      "publication": "Noema",
+      "url": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
+      "note": "Last November, shortly after Wikipedia cofounder Jimmy Wales launched his new book on what the free encyclopedia can teach us about rebuilding trust in polarized societies,…"
+    },
+    {
+      "field": "Mathematics",
+      "minutes": 21,
+      "title": "Intellectual Debt After Generative AI",
+      "author": "James O'Sullivan",
+      "publication": "Noema",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+      "note": "In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss."
+    },
     {
       "field": "Technology",
       "minutes": 17,
@@ -10,42 +46,6 @@
       "publication": "Aeon",
       "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
       "note": "AI now writes much of our software. Some developers mourn; others rejoice."
-    },
-    {
-      "field": "Philosophy",
-      "minutes": 15,
-      "title": "Does Behavior Emerge From Beyond the Physical World?",
-      "author": "Natalie Wolchover",
-      "publication": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "note": "&ldquo;O f all the many unpopular positions I&rsquo;ve taken over the decades &hellip; this one has by far generated the most pushback,&rdquo; Michael Levin, the prominent…"
-    },
-    {
-      "field": "Technology",
-      "minutes": 19,
-      "title": "The Road To Modernity Leads West From China",
-      "author": "Jacob Dreyer",
-      "publication": "Noema",
-      "url": "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china",
-      "note": "All roads once led to Rome, pulling conquered peoples and ambitious immigrants toward an imperial center."
-    },
-    {
-      "field": "Philosophy & Culture",
-      "minutes": 19,
-      "title": "Striving blind and raw",
-      "author": "David Bather Woods",
-      "publication": "Aeon",
-      "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
-      "note": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist."
-    },
-    {
-      "field": "Science & Mind",
-      "minutes": 15,
-      "title": "Heat Can Kill. It Can Also Heal",
-      "author": "Lina Zeldovich",
-      "publication": "Nautilus",
-      "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
-      "note": "From sauna sessions to hospital hyperthermia, it is emerging as a promising healing…"
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-03",
+  "edition": 93,
+  "reads": [
+    {
+      "field": "Mathematics",
+      "minutes": 12,
+      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "author": "Erica Klarreich",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "note": "Figuring out how to divvy up goods fairly is, quite literally, a task of biblical proportions."
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 25,
+      "title": "Should women be kings?",
+      "author": "Zachary H Garfield",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+      "note": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 29,
+      "title": "A Wikipedia Of Alternative Facts?",
+      "author": "Claire Wilmot",
+      "publication": "Noema",
+      "url": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
+      "note": "Last November, shortly after Wikipedia cofounder Jimmy Wales launched his new book on what the free encyclopedia can teach us about rebuilding trust in polarized societies,…"
+    },
+    {
+      "field": "Mathematics",
+      "minutes": 21,
+      "title": "Intellectual Debt After Generative AI",
+      "author": "James O'Sullivan",
+      "publication": "Noema",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+      "note": "In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss."
+    },
+    {
+      "field": "Technology",
+      "minutes": 17,
+      "title": "What was coding?",
+      "author": "Samuel Arbesman",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
+      "note": "AI now writes much of our software. Some developers mourn; others rejoice."
+    }
+  ]
+}
