@@ -1,7 +1,25 @@
 {
-  "date": "2026-12-03",
-  "edition": 93,
+  "date": "2026-12-04",
+  "edition": 94,
   "reads": [
+    {
+      "field": "Science",
+      "minutes": 12,
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "author": "Rohini Subrahmanyam",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "note": "In the early 2000s, Marco Gallio was cross&#x2d;country skiing in northern Sweden when he noticed tiny black specks scurrying across the snow."
+    },
+    {
+      "field": "Philosophy",
+      "minutes": 18,
+      "title": "When I vanished",
+      "author": "Webb Wright",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+      "note": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on…"
+    },
     {
       "field": "Mathematics",
       "minutes": 12,
@@ -28,24 +46,6 @@
       "publication": "Noema",
       "url": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
       "note": "Last November, shortly after Wikipedia cofounder Jimmy Wales launched his new book on what the free encyclopedia can teach us about rebuilding trust in polarized societies,…"
-    },
-    {
-      "field": "Mathematics",
-      "minutes": 21,
-      "title": "Intellectual Debt After Generative AI",
-      "author": "James O'Sullivan",
-      "publication": "Noema",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-      "note": "In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss."
-    },
-    {
-      "field": "Technology",
-      "minutes": 17,
-      "title": "What was coding?",
-      "author": "Samuel Arbesman",
-      "publication": "Aeon",
-      "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-      "note": "AI now writes much of our software. Some developers mourn; others rejoice."
     }
   ]
 }
