@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-05",
+  "edition": 95,
+  "reads": [
+    {
+      "field": "Science",
+      "minutes": 12,
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "author": "Rohini Subrahmanyam",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "note": "In the early 2000s, Marco Gallio was cross&#x2d;country skiing in northern Sweden when he noticed tiny black specks scurrying across the snow."
+    },
+    {
+      "field": "Philosophy",
+      "minutes": 18,
+      "title": "When I vanished",
+      "author": "Webb Wright",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+      "note": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on…"
+    },
+    {
+      "field": "Mathematics",
+      "minutes": 12,
+      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "author": "Erica Klarreich",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "note": "Figuring out how to divvy up goods fairly is, quite literally, a task of biblical proportions."
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 25,
+      "title": "Should women be kings?",
+      "author": "Zachary H Garfield",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+      "note": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 29,
+      "title": "A Wikipedia Of Alternative Facts?",
+      "author": "Claire Wilmot",
+      "publication": "Noema",
+      "url": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
+      "note": "Last November, shortly after Wikipedia cofounder Jimmy Wales launched his new book on what the free encyclopedia can teach us about rebuilding trust in polarized societies,…"
+    }
+  ]
+}
