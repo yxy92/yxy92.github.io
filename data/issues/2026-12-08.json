@@ -3,6 +3,15 @@
   "edition": 97,
   "reads": [
     {
+      "field": "Economics & Society",
+      "minutes": 29,
+      "title": "The whole of capitalism",
+      "author": "Sven Beckert",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "note": "The economic order that made the modern world is as much Asian as European."
+    },
+    {
       "field": "History",
       "minutes": 15,
       "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
@@ -37,15 +46,6 @@
       "publication": "Aeon",
       "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
       "note": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on…"
-    },
-    {
-      "field": "Mathematics",
-      "minutes": 12,
-      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
-      "author": "Erica Klarreich",
-      "publication": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-      "note": "Figuring out how to divvy up goods fairly is, quite literally, a task of biblical proportions."
     }
   ]
 }
