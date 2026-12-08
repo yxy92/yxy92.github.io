@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "edition": 97,
+  "reads": [
+    {
+      "field": "History",
+      "minutes": 15,
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "author": "Stephen Ornes",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "note": "I&rsquo;m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend."
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 21,
+      "title": "Permission to belong",
+      "author": "Ambihai Akilan",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+      "note": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states."
+    },
+    {
+      "field": "Science",
+      "minutes": 12,
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "author": "Rohini Subrahmanyam",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "note": "In the early 2000s, Marco Gallio was cross&#x2d;country skiing in northern Sweden when he noticed tiny black specks scurrying across the snow."
+    },
+    {
+      "field": "Philosophy",
+      "minutes": 18,
+      "title": "When I vanished",
+      "author": "Webb Wright",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+      "note": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on…"
+    },
+    {
+      "field": "Mathematics",
+      "minutes": 12,
+      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "author": "Erica Klarreich",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "note": "Figuring out how to divvy up goods fairly is, quite literally, a task of biblical proportions."
+    }
+  ]
+}

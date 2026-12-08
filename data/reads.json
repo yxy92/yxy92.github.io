@@ -1,7 +1,25 @@
 {
-  "date": "2026-12-06",
-  "edition": 96,
+  "date": "2026-12-08",
+  "edition": 97,
   "reads": [
+    {
+      "field": "History",
+      "minutes": 15,
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "author": "Stephen Ornes",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "note": "I&rsquo;m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend."
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 21,
+      "title": "Permission to belong",
+      "author": "Ambihai Akilan",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+      "note": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states."
+    },
     {
       "field": "Science",
       "minutes": 12,
@@ -28,24 +46,6 @@
       "publication": "Quanta Magazine",
       "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
       "note": "Figuring out how to divvy up goods fairly is, quite literally, a task of biblical proportions."
-    },
-    {
-      "field": "Philosophy & Culture",
-      "minutes": 25,
-      "title": "Should women be kings?",
-      "author": "Zachary H Garfield",
-      "publication": "Aeon",
-      "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-      "note": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on…"
-    },
-    {
-      "field": "Technology",
-      "minutes": 29,
-      "title": "A Wikipedia Of Alternative Facts?",
-      "author": "Claire Wilmot",
-      "publication": "Noema",
-      "url": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
-      "note": "Last November, shortly after Wikipedia cofounder Jimmy Wales launched his new book on what the free encyclopedia can teach us about rebuilding trust in polarized societies,…"
     }
   ]
 }
