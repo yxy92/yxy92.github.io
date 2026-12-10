@@ -1,7 +1,34 @@
 {
-  "date": "2026-12-08",
-  "edition": 97,
+  "date": "2026-12-10",
+  "edition": 98,
   "reads": [
+    {
+      "field": "Technology",
+      "minutes": 22,
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "author": "Charlie Wood",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "note": "Everything you see around you &mdash; every speck of matter and every glint of light &mdash; is a ripple in a quantum field."
+    },
+    {
+      "field": "Science & Mind",
+      "minutes": 25,
+      "title": "The Button",
+      "author": "Daniel J. Solove",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/the-button-1287453/",
+      "note": "Would you push…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 13,
+      "title": "Why Robots Can Do a Backflip but Can’t Change a Diaper",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499/",
+      "note": "A conversation with a roboticist working to give machines a sense of…"
+    },
     {
       "field": "Economics & Society",
       "minutes": 29,
@@ -19,33 +46,6 @@
       "publication": "Quanta Magazine",
       "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
       "note": "I&rsquo;m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend."
-    },
-    {
-      "field": "Philosophy & Culture",
-      "minutes": 21,
-      "title": "Permission to belong",
-      "author": "Ambihai Akilan",
-      "publication": "Aeon",
-      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
-      "note": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states."
-    },
-    {
-      "field": "Science",
-      "minutes": 12,
-      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-      "author": "Rohini Subrahmanyam",
-      "publication": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "note": "In the early 2000s, Marco Gallio was cross&#x2d;country skiing in northern Sweden when he noticed tiny black specks scurrying across the snow."
-    },
-    {
-      "field": "Philosophy",
-      "minutes": 18,
-      "title": "When I vanished",
-      "author": "Webb Wright",
-      "publication": "Aeon",
-      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-      "note": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on…"
     }
   ]
 }
