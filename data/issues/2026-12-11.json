@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "edition": 99,
+  "reads": [
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 20,
+      "title": "Our vital systems",
+      "author": "Nathalie Pettorelli",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+      "note": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 22,
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "author": "Charlie Wood",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "note": "Everything you see around you &mdash; every speck of matter and every glint of light &mdash; is a ripple in a quantum field."
+    },
+    {
+      "field": "Science & Mind",
+      "minutes": 25,
+      "title": "The Button",
+      "author": "Daniel J. Solove",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/the-button-1287453/",
+      "note": "Would you push…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 13,
+      "title": "Why Robots Can Do a Backflip but Can’t Change a Diaper",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499/",
+      "note": "A conversation with a roboticist working to give machines a sense of…"
+    },
+    {
+      "field": "Economics & Society",
+      "minutes": 29,
+      "title": "The whole of capitalism",
+      "author": "Sven Beckert",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "note": "The economic order that made the modern world is as much Asian as European."
+    }
+  ]
+}

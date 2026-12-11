@@ -1,7 +1,16 @@
 {
-  "date": "2026-12-10",
-  "edition": 98,
+  "date": "2026-12-11",
+  "edition": 99,
   "reads": [
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 20,
+      "title": "Our vital systems",
+      "author": "Nathalie Pettorelli",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+      "note": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on…"
+    },
     {
       "field": "Technology",
       "minutes": 22,
@@ -37,15 +46,6 @@
       "publication": "Aeon",
       "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
       "note": "The economic order that made the modern world is as much Asian as European."
-    },
-    {
-      "field": "History",
-      "minutes": 15,
-      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
-      "author": "Stephen Ornes",
-      "publication": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
-      "note": "I&rsquo;m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend."
     }
   ]
 }
