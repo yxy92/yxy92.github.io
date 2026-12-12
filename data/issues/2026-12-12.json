@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-12",
+  "edition": 100,
+  "reads": [
+    {
+      "field": "Mathematics",
+      "minutes": 12,
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "author": "Konstantin Kakaes",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "note": "In the vast world of mathematics, it now feels as if anything could happen at any time."
+    },
+    {
+      "field": "Philosophy",
+      "minutes": 17,
+      "title": "The vindication of Ernst Mach?",
+      "author": "Katharine Mullen",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "note": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on…"
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 20,
+      "title": "Our vital systems",
+      "author": "Nathalie Pettorelli",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+      "note": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 22,
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "author": "Charlie Wood",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "note": "Everything you see around you &mdash; every speck of matter and every glint of light &mdash; is a ripple in a quantum field."
+    },
+    {
+      "field": "Science & Mind",
+      "minutes": 25,
+      "title": "The Button",
+      "author": "Daniel J. Solove",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/the-button-1287453/",
+      "note": "Would you push…"
+    }
+  ]
+}
