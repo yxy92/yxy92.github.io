@@ -1,7 +1,16 @@
 {
-  "date": "2026-12-12",
-  "edition": 100,
+  "date": "2026-12-13",
+  "edition": 101,
   "reads": [
+    {
+      "field": "Technology",
+      "minutes": 15,
+      "title": "The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame?",
+      "author": "Peter Vickers",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/",
+      "note": "Or does evolution provide other…"
+    },
     {
       "field": "Mathematics",
       "minutes": 12,
@@ -37,15 +46,6 @@
       "publication": "Quanta Magazine",
       "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
       "note": "Everything you see around you &mdash; every speck of matter and every glint of light &mdash; is a ripple in a quantum field."
-    },
-    {
-      "field": "Science & Mind",
-      "minutes": 25,
-      "title": "The Button",
-      "author": "Daniel J. Solove",
-      "publication": "Nautilus",
-      "url": "https://nautil.us/the-button-1287453/",
-      "note": "Would you push…"
     }
   ]
 }

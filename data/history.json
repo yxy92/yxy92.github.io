@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://www.quantamagazine.org/black-holes-or-black-hole-stars-astronomers-spar-over-webb-telescopes-little-red-dots-20260914/",
-    "featuredAt": "2026-09-14"
-  },
-  {
-    "url": "https://aeon.co/essays/its-not-just-screen-time-kids-are-bombarded-by-hectic-media",
-    "featuredAt": "2026-09-14"
-  },
-  {
-    "url": "https://nautil.us/the-promise-and-peril-of-toad-smoking-the-everest-of-psychedelics-1284999/",
-    "featuredAt": "2026-09-14"
-  },
-  {
     "url": "https://www.noemamag.com/a-new-form-of-life",
     "featuredAt": "2026-09-15"
   },
@@ -626,5 +614,9 @@
   {
     "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
     "featuredAt": "2026-12-12"
+  },
+  {
+    "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/",
+    "featuredAt": "2026-12-13"
   }
 ]
