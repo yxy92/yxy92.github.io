@@ -1,7 +1,34 @@
 {
-  "date": "2026-12-14",
-  "edition": 102,
+  "date": "2026-12-15",
+  "edition": 103,
   "reads": [
+    {
+      "field": "Mathematics",
+      "minutes": 14,
+      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+      "author": "Claire L. Evans",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "note": "For most of his career, Mohammed AlQuraishi was one of the world&rsquo;s leading experts on the protein&#x2d;folding problem."
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 22,
+      "title": "Liberal absolutism",
+      "author": "Harvey Neptune",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+      "note": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 13,
+      "title": "Reasons for Optimism from an AI Doomer",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/reasons-for-optimism-from-an-ai-doomer-1287598/",
+      "note": "Doom Debates’ host says we’re in a narrow window where we can still avert…"
+    },
     {
       "field": "Technology",
       "minutes": 15,
@@ -19,33 +46,6 @@
       "publication": "Quanta Magazine",
       "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
       "note": "In the vast world of mathematics, it now feels as if anything could happen at any time."
-    },
-    {
-      "field": "Philosophy",
-      "minutes": 17,
-      "title": "The vindication of Ernst Mach?",
-      "author": "Katharine Mullen",
-      "publication": "Aeon",
-      "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-      "note": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on…"
-    },
-    {
-      "field": "Philosophy & Culture",
-      "minutes": 20,
-      "title": "Our vital systems",
-      "author": "Nathalie Pettorelli",
-      "publication": "Aeon",
-      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
-      "note": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on…"
-    },
-    {
-      "field": "Technology",
-      "minutes": 22,
-      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-      "author": "Charlie Wood",
-      "publication": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-      "note": "Everything you see around you &mdash; every speck of matter and every glint of light &mdash; is a ripple in a quantum field."
     }
   ]
 }
