@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-16",
+  "edition": 104,
+  "reads": [
+    {
+      "field": "Technology",
+      "minutes": 16,
+      "title": "Structural limits",
+      "author": "Gregor Greslehner",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+      "note": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on…"
+    },
+    {
+      "field": "Mathematics",
+      "minutes": 14,
+      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+      "author": "Claire L. Evans",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "note": "For most of his career, Mohammed AlQuraishi was one of the world&rsquo;s leading experts on the protein&#x2d;folding problem."
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 22,
+      "title": "Liberal absolutism",
+      "author": "Harvey Neptune",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+      "note": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 13,
+      "title": "Reasons for Optimism from an AI Doomer",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/reasons-for-optimism-from-an-ai-doomer-1287598/",
+      "note": "Doom Debates’ host says we’re in a narrow window where we can still avert…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 15,
+      "title": "The Search for Intelligent Aliens Has Yielded Nothing. Is Hostile AI to Blame?",
+      "author": "Peter Vickers",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/",
+      "note": "Or does evolution provide other…"
+    }
+  ]
+}

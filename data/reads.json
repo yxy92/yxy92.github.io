@@ -1,7 +1,16 @@
 {
-  "date": "2026-12-15",
-  "edition": 103,
+  "date": "2026-12-16",
+  "edition": 104,
   "reads": [
+    {
+      "field": "Technology",
+      "minutes": 16,
+      "title": "Structural limits",
+      "author": "Gregor Greslehner",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+      "note": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on…"
+    },
     {
       "field": "Mathematics",
       "minutes": 14,
@@ -37,15 +46,6 @@
       "publication": "Nautilus",
       "url": "https://nautil.us/the-search-for-intelligent-aliens-has-yielded-nothing-is-hostile-ai-to-blame-1287559/",
       "note": "Or does evolution provide other…"
-    },
-    {
-      "field": "Mathematics",
-      "minutes": 12,
-      "title": "The AI Avalanche Continues to Sweep Over Math",
-      "author": "Konstantin Kakaes",
-      "publication": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-      "note": "In the vast world of mathematics, it now feels as if anything could happen at any time."
     }
   ]
 }
