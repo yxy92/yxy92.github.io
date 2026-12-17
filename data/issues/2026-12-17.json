@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-17",
+  "edition": 105,
+  "reads": [
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 20,
+      "title": "The afterlife of certainty",
+      "author": "Henrick Karoliszyn",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+      "note": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft."
+    },
+    {
+      "field": "Mind",
+      "minutes": 13,
+      "title": "“Ghosts Tried to Murder Me”",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/ghosts-tried-to-murder-me-1287693/",
+      "note": "A conversation with Danish neuroscientist and author Baland Jalal about the demons people encounter in the borderlands of…"
+    },
+    {
+      "field": "Physics",
+      "minutes": 10,
+      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "author": "Robin George Andrews",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "note": "Imagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls."
+    },
+    {
+      "field": "Economics & Society",
+      "minutes": 16,
+      "title": "Don’t Draft Me Into The War On Cancer",
+      "author": "Carrie Arnold",
+      "publication": "Noema",
+      "url": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer",
+      "note": "“And a special warm welcome to our newest cancer warriors!” My brain immediately short-circuited upon reading my Facebook notification."
+    },
+    {
+      "field": "Mathematics",
+      "minutes": 11,
+      "title": "Eighteen Approachable, Enjoyable Books About Mathematicians",
+      "author": "Jason Socrates Bardi",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/eighteen-approachable-enjoyable-books-about-mathematicians-1287650/",
+      "note": "These books celebrate the human face of…"
+    }
+  ]
+}

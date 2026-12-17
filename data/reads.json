@@ -1,7 +1,25 @@
 {
-  "date": "2026-12-16",
-  "edition": 104,
+  "date": "2026-12-17",
+  "edition": 105,
   "reads": [
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 20,
+      "title": "The afterlife of certainty",
+      "author": "Henrick Karoliszyn",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+      "note": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft."
+    },
+    {
+      "field": "Mind",
+      "minutes": 13,
+      "title": "“Ghosts Tried to Murder Me”",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/ghosts-tried-to-murder-me-1287693/",
+      "note": "A conversation with Danish neuroscientist and author Baland Jalal about the demons people encounter in the borderlands of…"
+    },
     {
       "field": "Physics",
       "minutes": 10,
@@ -28,24 +46,6 @@
       "publication": "Nautilus",
       "url": "https://nautil.us/eighteen-approachable-enjoyable-books-about-mathematicians-1287650/",
       "note": "These books celebrate the human face of…"
-    },
-    {
-      "field": "Technology",
-      "minutes": 16,
-      "title": "Structural limits",
-      "author": "Gregor Greslehner",
-      "publication": "Aeon",
-      "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
-      "note": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on…"
-    },
-    {
-      "field": "Mathematics",
-      "minutes": 14,
-      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
-      "author": "Claire L. Evans",
-      "publication": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "note": "For most of his career, Mohammed AlQuraishi was one of the world&rsquo;s leading experts on the protein&#x2d;folding problem."
     }
   ]
 }
