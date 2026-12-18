@@ -1,7 +1,34 @@
 {
-  "date": "2026-12-17",
-  "edition": 105,
+  "date": "2026-12-18",
+  "edition": 106,
   "reads": [
+    {
+      "field": "History",
+      "minutes": 11,
+      "title": "Why Does Nature Rhyme?",
+      "author": "Natalie Wolchover",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "note": "&ldquo;History doesn&rsquo;t repeat itself, but it often rhymes,&rdquo; the aphorism goes."
+    },
+    {
+      "field": "Science & Mind",
+      "minutes": 11,
+      "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
+      "note": "Science refutes what Spinal Tap might…"
+    },
+    {
+      "field": "History",
+      "minutes": 25,
+      "title": "Doulas at the threshold",
+      "author": "Sunni Hart",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+      "note": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on…"
+    },
     {
       "field": "Philosophy & Culture",
       "minutes": 20,
@@ -19,33 +46,6 @@
       "publication": "Nautilus",
       "url": "https://nautil.us/ghosts-tried-to-murder-me-1287693/",
       "note": "A conversation with Danish neuroscientist and author Baland Jalal about the demons people encounter in the borderlands of…"
-    },
-    {
-      "field": "Physics",
-      "minutes": 10,
-      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-      "author": "Robin George Andrews",
-      "publication": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-      "note": "Imagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls."
-    },
-    {
-      "field": "Economics & Society",
-      "minutes": 16,
-      "title": "Don’t Draft Me Into The War On Cancer",
-      "author": "Carrie Arnold",
-      "publication": "Noema",
-      "url": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer",
-      "note": "“And a special warm welcome to our newest cancer warriors!” My brain immediately short-circuited upon reading my Facebook notification."
-    },
-    {
-      "field": "Mathematics",
-      "minutes": 11,
-      "title": "Eighteen Approachable, Enjoyable Books About Mathematicians",
-      "author": "Jason Socrates Bardi",
-      "publication": "Nautilus",
-      "url": "https://nautil.us/eighteen-approachable-enjoyable-books-about-mathematicians-1287650/",
-      "note": "These books celebrate the human face of…"
     }
   ]
 }

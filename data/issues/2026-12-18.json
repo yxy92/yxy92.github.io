@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-18",
+  "edition": 106,
+  "reads": [
+    {
+      "field": "History",
+      "minutes": 11,
+      "title": "Why Does Nature Rhyme?",
+      "author": "Natalie Wolchover",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "note": "&ldquo;History doesn&rsquo;t repeat itself, but it often rhymes,&rdquo; the aphorism goes."
+    },
+    {
+      "field": "Science & Mind",
+      "minutes": 11,
+      "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
+      "note": "Science refutes what Spinal Tap might…"
+    },
+    {
+      "field": "History",
+      "minutes": 25,
+      "title": "Doulas at the threshold",
+      "author": "Sunni Hart",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+      "note": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on…"
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 20,
+      "title": "The afterlife of certainty",
+      "author": "Henrick Karoliszyn",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+      "note": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft."
+    },
+    {
+      "field": "Mind",
+      "minutes": 13,
+      "title": "“Ghosts Tried to Murder Me”",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/ghosts-tried-to-murder-me-1287693/",
+      "note": "A conversation with Danish neuroscientist and author Baland Jalal about the demons people encounter in the borderlands of…"
+    }
+  ]
+}
