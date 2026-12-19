@@ -1,7 +1,16 @@
 {
-  "date": "2026-12-18",
-  "edition": 106,
+  "date": "2026-12-19",
+  "edition": 107,
   "reads": [
+    {
+      "field": "Life & Earth",
+      "minutes": 10,
+      "title": "Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes?",
+      "author": "Priyanka Runwal",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759/",
+      "note": "We shed genetic material all the time, in sloughed-off skin cells and as we breathe or cough."
+    },
     {
       "field": "History",
       "minutes": 11,
@@ -37,15 +46,6 @@
       "publication": "Aeon",
       "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
       "note": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft."
-    },
-    {
-      "field": "Mind",
-      "minutes": 13,
-      "title": "“Ghosts Tried to Murder Me”",
-      "author": "Kristen French",
-      "publication": "Nautilus",
-      "url": "https://nautil.us/ghosts-tried-to-murder-me-1287693/",
-      "note": "A conversation with Danish neuroscientist and author Baland Jalal about the demons people encounter in the borderlands of…"
     }
   ]
 }
