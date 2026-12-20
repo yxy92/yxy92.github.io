@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-20",
+  "edition": 108,
+  "reads": [
+    {
+      "field": "Life & Earth",
+      "minutes": 14,
+      "title": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
+      "author": "Rachel Brazil",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/",
+      "note": "Fully automated setups would conduct experiments from A to Z — designing, executing, analyzing, then planning the next round — to find better catalysts, alloys and more, in…"
+    },
+    {
+      "field": "Life & Earth",
+      "minutes": 10,
+      "title": "Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes?",
+      "author": "Priyanka Runwal",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759/",
+      "note": "We shed genetic material all the time, in sloughed-off skin cells and as we breathe or cough."
+    },
+    {
+      "field": "History",
+      "minutes": 11,
+      "title": "Why Does Nature Rhyme?",
+      "author": "Natalie Wolchover",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "note": "&ldquo;History doesn&rsquo;t repeat itself, but it often rhymes,&rdquo; the aphorism goes."
+    },
+    {
+      "field": "Science & Mind",
+      "minutes": 11,
+      "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
+      "note": "Science refutes what Spinal Tap might…"
+    },
+    {
+      "field": "History",
+      "minutes": 25,
+      "title": "Doulas at the threshold",
+      "author": "Sunni Hart",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+      "note": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on…"
+    }
+  ]
+}
