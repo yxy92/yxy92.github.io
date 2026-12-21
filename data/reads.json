@@ -1,7 +1,34 @@
 {
-  "date": "2026-12-20",
-  "edition": 108,
+  "date": "2026-12-21",
+  "edition": 109,
   "reads": [
+    {
+      "field": "Mathematics",
+      "minutes": 15,
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "author": "Erica Klarreich",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "note": "On October 21, the theoretical computer scientist Ryan Williams of the Massachusetts Institute of Technology emailed four prominent colleagues and asked them to entertain a…"
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 17,
+      "title": "The hominin in the mirror",
+      "author": "Peter Sahlins",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "note": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on…"
+    },
+    {
+      "field": "Science & Mind",
+      "minutes": 14,
+      "title": "A Radical Twist on Gaia, Fifty Years Later",
+      "author": "Elena Kazamia",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779/",
+      "note": "W. Ford Doolittle’s dramatic change of heart at the end of a storied…"
+    },
     {
       "field": "Life & Earth",
       "minutes": 14,
@@ -19,33 +46,6 @@
       "publication": "Nautilus",
       "url": "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759/",
       "note": "We shed genetic material all the time, in sloughed-off skin cells and as we breathe or cough."
-    },
-    {
-      "field": "History",
-      "minutes": 11,
-      "title": "Why Does Nature Rhyme?",
-      "author": "Natalie Wolchover",
-      "publication": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-      "note": "&ldquo;History doesn&rsquo;t repeat itself, but it often rhymes,&rdquo; the aphorism goes."
-    },
-    {
-      "field": "Science & Mind",
-      "minutes": 11,
-      "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
-      "author": "Kristen French",
-      "publication": "Nautilus",
-      "url": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
-      "note": "Science refutes what Spinal Tap might…"
-    },
-    {
-      "field": "History",
-      "minutes": 25,
-      "title": "Doulas at the threshold",
-      "author": "Sunni Hart",
-      "publication": "Aeon",
-      "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
-      "note": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on…"
     }
   ]
 }
