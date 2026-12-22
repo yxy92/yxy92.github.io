@@ -1,7 +1,16 @@
 {
-  "date": "2026-12-21",
-  "edition": 109,
+  "date": "2026-12-22",
+  "edition": 110,
   "reads": [
+    {
+      "field": "Mind",
+      "minutes": 16,
+      "title": "Mapping our dynamic minds",
+      "author": "Morten L Kringelbach & Gustavo Deco",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "note": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on…"
+    },
     {
       "field": "Mathematics",
       "minutes": 15,
@@ -37,15 +46,6 @@
       "publication": "Nautilus",
       "url": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/",
       "note": "Fully automated setups would conduct experiments from A to Z — designing, executing, analyzing, then planning the next round — to find better catalysts, alloys and more, in…"
-    },
-    {
-      "field": "Life & Earth",
-      "minutes": 10,
-      "title": "Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes?",
-      "author": "Priyanka Runwal",
-      "publication": "Nautilus",
-      "url": "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759/",
-      "note": "We shed genetic material all the time, in sloughed-off skin cells and as we breathe or cough."
     }
   ]
 }
