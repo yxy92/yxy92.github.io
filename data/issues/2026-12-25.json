@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-25",
+  "edition": 113,
+  "reads": [
+    {
+      "field": "Technology",
+      "minutes": 12,
+      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
+      "note": "“It’s been very AI-light for…"
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 15,
+      "title": "What is a non-foolish risk?",
+      "author": "Duncan Pritchard",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "note": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard Read on…"
+    },
+    {
+      "field": "Mind",
+      "minutes": 16,
+      "title": "Mapping our dynamic minds",
+      "author": "Morten L Kringelbach & Gustavo Deco",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "note": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on…"
+    },
+    {
+      "field": "Mathematics",
+      "minutes": 15,
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "author": "Erica Klarreich",
+      "publication": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "note": "On October 21, the theoretical computer scientist Ryan Williams of the Massachusetts Institute of Technology emailed four prominent colleagues and asked them to entertain a…"
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 17,
+      "title": "The hominin in the mirror",
+      "author": "Peter Sahlins",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "note": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on…"
+    }
+  ]
+}

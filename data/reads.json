@@ -1,7 +1,16 @@
 {
-  "date": "2026-12-24",
-  "edition": 112,
+  "date": "2026-12-25",
+  "edition": 113,
   "reads": [
+    {
+      "field": "Technology",
+      "minutes": 12,
+      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
+      "note": "“It’s been very AI-light for…"
+    },
     {
       "field": "Philosophy & Culture",
       "minutes": 15,
@@ -37,15 +46,6 @@
       "publication": "Aeon",
       "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
       "note": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on…"
-    },
-    {
-      "field": "Science & Mind",
-      "minutes": 14,
-      "title": "A Radical Twist on Gaia, Fifty Years Later",
-      "author": "Elena Kazamia",
-      "publication": "Nautilus",
-      "url": "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779/",
-      "note": "W. Ford Doolittle’s dramatic change of heart at the end of a storied…"
     }
   ]
 }
