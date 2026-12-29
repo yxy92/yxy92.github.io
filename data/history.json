@@ -1,13 +1,5 @@
 [
   {
-    "url": "https://www.quantamagazine.org/surprisingly-complex-waves-reveal-the-brains-inner-workings-20260930/",
-    "featuredAt": "2026-09-30"
-  },
-  {
-    "url": "https://nautil.us/do-transplanted-hearts-assume-the-age-of-their-new-host-1285381/",
-    "featuredAt": "2026-09-30"
-  },
-  {
     "url": "https://www.noemamag.com/the-ais-are-not-going-rogue",
     "featuredAt": "2026-10-01"
   },
@@ -586,5 +578,9 @@
   {
     "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
     "featuredAt": "2026-12-25"
+  },
+  {
+    "url": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973/",
+    "featuredAt": "2026-12-29"
   }
 ]

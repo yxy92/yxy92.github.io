@@ -1,7 +1,16 @@
 {
-  "date": "2026-12-28",
-  "edition": 116,
+  "date": "2026-12-29",
+  "edition": 117,
   "reads": [
+    {
+      "field": "Science & Mind",
+      "minutes": 19,
+      "title": "An Anthropologist on a New Way to Slow Down and Change How We Live",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973/",
+      "note": "A conversation with author Vincent Ialenti about deep time and the future of…"
+    },
     {
       "field": "Technology",
       "minutes": 12,
@@ -37,15 +46,6 @@
       "publication": "Quanta Magazine",
       "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
       "note": "On October 21, the theoretical computer scientist Ryan Williams of the Massachusetts Institute of Technology emailed four prominent colleagues and asked them to entertain a…"
-    },
-    {
-      "field": "Philosophy & Culture",
-      "minutes": 17,
-      "title": "The hominin in the mirror",
-      "author": "Peter Sahlins",
-      "publication": "Aeon",
-      "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
-      "note": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on…"
     }
   ]
 }
