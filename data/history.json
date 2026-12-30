@@ -1,13 +1,5 @@
 [
   {
-    "url": "https://www.noemamag.com/the-ais-are-not-going-rogue",
-    "featuredAt": "2026-10-01"
-  },
-  {
-    "url": "https://aeon.co/essays/why-real-intelligence-is-something-more-than-optimisation",
-    "featuredAt": "2026-10-01"
-  },
-  {
     "url": "https://www.quantamagazine.org/sea-monkeys-show-scientists-how-to-rewrite-a-rule-of-turbulence-20261002/",
     "featuredAt": "2026-10-02"
   },
@@ -582,5 +574,9 @@
   {
     "url": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973/",
     "featuredAt": "2026-12-29"
+  },
+  {
+    "url": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093/",
+    "featuredAt": "2026-12-30"
   }
 ]

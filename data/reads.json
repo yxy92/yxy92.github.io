@@ -1,7 +1,16 @@
 {
-  "date": "2026-12-29",
-  "edition": 117,
+  "date": "2026-12-30",
+  "edition": 118,
   "reads": [
+    {
+      "field": "Science & Mind",
+      "minutes": 10,
+      "title": "Are Humans Getting More Intelligent—or Less?",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093/",
+      "note": "The answer to this question is more complicated than it might seem at…"
+    },
     {
       "field": "Science & Mind",
       "minutes": 19,
@@ -37,15 +46,6 @@
       "publication": "Aeon",
       "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
       "note": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on…"
-    },
-    {
-      "field": "Mathematics",
-      "minutes": 15,
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "author": "Erica Klarreich",
-      "publication": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-      "note": "On October 21, the theoretical computer scientist Ryan Williams of the Massachusetts Institute of Technology emailed four prominent colleagues and asked them to entertain a…"
     }
   ]
 }
