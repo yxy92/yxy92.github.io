@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-31",
+  "edition": 119,
+  "reads": [
+    {
+      "field": "Science & Mind",
+      "minutes": 10,
+      "title": "Are Humans Getting More Intelligent—or Less?",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093/",
+      "note": "The answer to this question is more complicated than it might seem at…"
+    },
+    {
+      "field": "Science & Mind",
+      "minutes": 19,
+      "title": "An Anthropologist on a New Way to Slow Down and Change How We Live",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973/",
+      "note": "A conversation with author Vincent Ialenti about deep time and the future of…"
+    },
+    {
+      "field": "Technology",
+      "minutes": 12,
+      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+      "author": "Kristen French",
+      "publication": "Nautilus",
+      "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
+      "note": "“It’s been very AI-light for…"
+    },
+    {
+      "field": "Philosophy & Culture",
+      "minutes": 15,
+      "title": "What is a non-foolish risk?",
+      "author": "Duncan Pritchard",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "note": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard Read on…"
+    },
+    {
+      "field": "Mind",
+      "minutes": 16,
+      "title": "Mapping our dynamic minds",
+      "author": "Morten L Kringelbach & Gustavo Deco",
+      "publication": "Aeon",
+      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "note": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on…"
+    }
+  ]
+}
